@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nome": "Mouse Gamer",
+    "preco": 89.9,
+    "categoria": "Periféricos",
+    "descricao": "Mouse para jogos, com boa precisão e botões laterais.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 2,
+    "nome": "Teclado Mecânico",
+    "preco": 199.9,
+    "categoria": "Periféricos",
+    "descricao": "Teclado com teclas mecânicas, indicado para jogos e digitação.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 3,
+    "nome": "Headset",
+    "preco": 149.9,
+    "categoria": "Áudio",
+    "descricao": "Fone de ouvido com microfone para jogos e chamadas.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 4,
+    "nome": "Monitor Gamer",
+    "preco": 899.9,
+    "categoria": "Monitores",
+    "descricao": "Monitor voltado para jogos, com imagem fluida.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 5,
+    "nome": "Placa de Vídeo",
+    "preco": 1899.9,
+    "categoria": "Componentes",
+    "descricao": "Placa responsável por processar os gráficos do computador.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 6,
+    "nome": "Mousepad",
+    "preco": 39.9,
+    "categoria": "Acessórios",
+    "descricao": "Base para o mouse, que facilita o movimento.",
+    "imagem": "/sem-imagem.svg"
+  },
+  {
+    "id": 7,
+    "nome": "Webcam",
+    "preco": 129.9,
+    "categoria": "Vídeo",
+    "descricao": "Câmera para videochamadas e gravações.",
+    "imagem": "/sem-imagem.svg"
+  }
+]
